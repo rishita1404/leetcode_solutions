@@ -10,6 +10,9 @@ class Solution {
             rev=rev*10+d;
             a/=10;
         }
-        return (x==rev) ? true : false;
+        if(x==rev){
+            return true;
+        }
+        return false;
     }
 }
