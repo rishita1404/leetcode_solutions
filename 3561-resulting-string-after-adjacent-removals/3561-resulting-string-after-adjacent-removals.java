@@ -1,21 +1,17 @@
 class Solution {
     public String resultingString(String s) {
-        Stack<Character> stack=new Stack<>();
+        StringBuilder res=new StringBuilder();
         for(char ch:s.toCharArray()){
-            if(!stack.isEmpty()){
-                char top=stack.peek();
+            if(res.length()>0){
+                char top=res.charAt(res.length()-1);
                 int diff=Math.abs(ch-top);
                 if(diff==1 || diff==25){
-                    stack.pop();
+                    res.deleteCharAt(res.length()-1);
                     continue;
                 }
             }
-            stack.push(ch);
+            res.append(ch);
         }
-        StringBuilder res=new StringBuilder();
-        while(!stack.isEmpty()){
-            res.append(stack.pop());
-        }
-        return res.reverse().toString();
+        return res.toString();
     }
 }
