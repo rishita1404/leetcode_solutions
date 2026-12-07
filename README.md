@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/rishita1404/leetcode_solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rishita1404/leetcode_solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/rishita1404/leetcode_solutions/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/rishita1404/leetcode_solutions/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/rishita1404/leetcode_solutions/tree/master/2469-convert-the-temperature) |
 ## Bit Manipulation
 |  |
@@ -442,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/rishita1404/leetcode_solutions/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rishita1404/leetcode_solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2413-smallest-even-multiple](https://github.com/rishita1404/leetcode_solutions/tree/master/2413-smallest-even-multiple) |
 ## Bracket Sequences
 |  |
 | ------- |
