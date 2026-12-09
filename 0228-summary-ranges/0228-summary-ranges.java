@@ -4,16 +4,14 @@ class Solution {
         int i=0;
         while(i<nums.length){
             int a=nums[i];
-            int b=nums[i];
-            while(i+1<nums.length && (long)b+1==nums[i+1]){
-                b=nums[i+1];
+            while(i+1<nums.length && (long)nums[i]+1==nums[i+1]){
                 i++;
             }
-            if(a==b){
+            if(a==nums[i]){
                 res.add(String.valueOf(a));
             }
             else{
-                res.add(a+"->"+b);
+                res.add(a+"->"+nums[i]);
             }
             i++;
         }
