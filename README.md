@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/rishita1404/leetcode_solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/rishita1404/leetcode_solutions/tree/master/0680-valid-palindrome-ii) |
 | [0771-jewels-and-stones](https://github.com/rishita1404/leetcode_solutions/tree/master/0771-jewels-and-stones) |
+| [1844-replace-all-digits-with-characters](https://github.com/rishita1404/leetcode_solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rishita1404/leetcode_solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2390-removing-stars-from-a-string](https://github.com/rishita1404/leetcode_solutions/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rishita1404/leetcode_solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
