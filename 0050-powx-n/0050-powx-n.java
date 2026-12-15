@@ -1,18 +1,17 @@
 class Solution {
     public double myPow(double x, int n) {
-        double result=1.0;
-        long b=n;
-        if(b<0){
-            x=1/x;
-            b=-b;
+        if(n==0){
+            return 1;
         }
-        while(b>0){
-            if(b%2==1){
-                result*=x;
-            }
-            x*=x;
-            b/=2;
+        if(n<0){
+            return 1/(x*myPow(x, -(n+1)));
         }
-        return result;
+        double half=myPow(x, n/2);
+        if(n%2==0){
+            return half*half;
+        }
+        else{
+            return half*half*x;
+        }
     }
 }
