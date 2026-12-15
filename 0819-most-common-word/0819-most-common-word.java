@@ -5,22 +5,11 @@ class Solution {
         for(String b:banned){
             set.add(b);
         }
-        StringBuilder p=new StringBuilder();
-        for(char ch: paragraph.toCharArray()){
-            if(Character.isLetter(ch)){
-                p.append(Character.toLowerCase(ch));
+        String[] para=paragraph.toLowerCase().split("[^a-z]+");
+        for(String p:para){
+            if(!set.contains(p)){
+                map.put(p, map.getOrDefault(p, 0)+1);
             }
-            else{
-                String r=p.toString();
-                if(!set.contains(r) && r.length()!=0){
-                    map.put(r, map.getOrDefault(r, 0)+1);
-                }
-                p.setLength(0);
-            }
-        }
-        String r=p.toString();
-        if(!set.contains(r) && r.length()!=0){
-            map.put(r, map.getOrDefault(r, 0)+1);
         }
         String res=new String();
         int count=0;
