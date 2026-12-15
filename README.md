@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0867-transpose-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishita1404/leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/rishita1404/leetcode_solutions/tree/master/0992-subarrays-with-k-different-integers) |
+| [1122-relative-sort-array](https://github.com/rishita1404/leetcode_solutions/tree/master/1122-relative-sort-array) |
 | [1207-unique-number-of-occurrences](https://github.com/rishita1404/leetcode_solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rishita1404/leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/rishita1404/leetcode_solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/rishita1404/leetcode_solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/rishita1404/leetcode_solutions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishita1404/leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1122-relative-sort-array](https://github.com/rishita1404/leetcode_solutions/tree/master/1122-relative-sort-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rishita1404/leetcode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/rishita1404/leetcode_solutions/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/rishita1404/leetcode_solutions/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0992-subarrays-with-k-different-integers](https://github.com/rishita1404/leetcode_solutions/tree/master/0992-subarrays-with-k-different-integers) |
+| [1122-relative-sort-array](https://github.com/rishita1404/leetcode_solutions/tree/master/1122-relative-sort-array) |
 | [1207-unique-number-of-occurrences](https://github.com/rishita1404/leetcode_solutions/tree/master/1207-unique-number-of-occurrences) |
 | [2295-replace-elements-in-an-array](https://github.com/rishita1404/leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Sliding Window
@@ -497,10 +500,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/rishita1404/leetcode_solutions/tree/master/0075-sort-colors) |
+| [1122-relative-sort-array](https://github.com/rishita1404/leetcode_solutions/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/rishita1404/leetcode_solutions/tree/master/0075-sort-colors) |
+| [1122-relative-sort-array](https://github.com/rishita1404/leetcode_solutions/tree/master/1122-relative-sort-array) |
 ## String Matching
 |  |
 | ------- |
@@ -545,4 +550,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/rishita1404/leetcode_solutions/tree/master/0292-nim-game) |
+## Counting Sort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/rishita1404/leetcode_solutions/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
