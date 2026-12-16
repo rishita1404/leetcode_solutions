@@ -10,11 +10,12 @@ class Solution {
                 largest=num;
             }
         }
-        while(largest%smallest!=0){
-            int rem=largest%smallest;
-            largest=smallest;
-            smallest=rem;
+        return GCD(largest, smallest);
+    }
+    public int GCD(int i, int j){
+        if(j==0){
+            return i;
         }
-        return smallest;
+        return GCD(j, i%j);
     }
 }
