@@ -3,20 +3,20 @@ class Solution {
         for(int i=0; i<9; i++){
             HashSet<Character> set=new HashSet<>();
             for(int j=0; j<9; j++){
-                if(board[i][j]!='.'){
-                    if(!set.add(board[i][j])){
-                        return false;
-                    }
+                if(board[i][j]=='.') continue;
+                else{
+                    if(set.contains(board[i][j])) return false;
+                    set.add(board[i][j]);
                 }
             }
         }
         for(int i=0; i<9; i++){
             HashSet<Character> set=new HashSet<>();
             for(int j=0; j<9; j++){
-                if(board[j][i]!='.'){
-                    if(!set.add(board[j][i])){
-                        return false;
-                    }
+                if(board[j][i]=='.') continue;
+                else{
+                    if(set.contains(board[j][i])) return false;
+                    set.add(board[j][i]);
                 }
             }
         }
@@ -25,10 +25,10 @@ class Solution {
                 HashSet<Character> set=new HashSet<>();
                 for(int i=row; i<row+3; i++){
                     for(int j=col; j<col+3; j++){
-                        if(board[i][j]!='.'){
-                            if(!set.add(board[i][j])){
-                                return false;
-                            }
+                        if(board[i][j]=='.') continue;
+                        else{
+                            if(set.contains(board[i][j])) return false;
+                            set.add(board[i][j]);
                         }
                     }
                 }
