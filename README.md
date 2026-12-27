@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/rishita1404/leetcode_solutions/tree/master/0525-contiguous-array) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/rishita1404/leetcode_solutions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/rishita1404/leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0566-reshape-the-matrix) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/rishita1404/leetcode_solutions/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0682-baseball-game](https://github.com/rishita1404/leetcode_solutions/tree/master/0682-baseball-game) |
 | [0697-degree-of-an-array](https://github.com/rishita1404/leetcode_solutions/tree/master/0697-degree-of-an-array) |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/rishita1404/leetcode_solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0074-search-a-2d-matrix) |
+| [0566-reshape-the-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/rishita1404/leetcode_solutions/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
@@ -460,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/rishita1404/leetcode_solutions/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/rishita1404/leetcode_solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/rishita1404/leetcode_solutions/tree/master/0412-fizz-buzz) |
+| [0566-reshape-the-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/rishita1404/leetcode_solutions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/rishita1404/leetcode_solutions/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0867-transpose-matrix) |
