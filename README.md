@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/rishita1404/leetcode_solutions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/rishita1404/leetcode_solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/rishita1404/leetcode_solutions/tree/master/0680-valid-palindrome-ii) |
+| [0832-flipping-an-image](https://github.com/rishita1404/leetcode_solutions/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/rishita1404/leetcode_solutions/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/rishita1404/leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishita1404/leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/rishita1404/leetcode_solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/rishita1404/leetcode_solutions/tree/master/0739-daily-temperatures) |
 | [0819-most-common-word](https://github.com/rishita1404/leetcode_solutions/tree/master/0819-most-common-word) |
+| [0832-flipping-an-image](https://github.com/rishita1404/leetcode_solutions/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0867-transpose-matrix) |
 | [0946-validate-stack-sequences](https://github.com/rishita1404/leetcode_solutions/tree/master/0946-validate-stack-sequences) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishita1404/leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/rishita1404/leetcode_solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0074-search-a-2d-matrix) |
 | [0566-reshape-the-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0566-reshape-the-matrix) |
+| [0832-flipping-an-image](https://github.com/rishita1404/leetcode_solutions/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/rishita1404/leetcode_solutions/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
@@ -339,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/rishita1404/leetcode_solutions/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/rishita1404/leetcode_solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/rishita1404/leetcode_solutions/tree/master/0268-missing-number) |
+| [0832-flipping-an-image](https://github.com/rishita1404/leetcode_solutions/tree/master/0832-flipping-an-image) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/rishita1404/leetcode_solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2351-first-letter-to-appear-twice](https://github.com/rishita1404/leetcode_solutions/tree/master/2351-first-letter-to-appear-twice) |
 ## Divide and Conquer
@@ -464,6 +468,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/rishita1404/leetcode_solutions/tree/master/0412-fizz-buzz) |
 | [0566-reshape-the-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/rishita1404/leetcode_solutions/tree/master/0682-baseball-game) |
+| [0832-flipping-an-image](https://github.com/rishita1404/leetcode_solutions/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/rishita1404/leetcode_solutions/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/rishita1404/leetcode_solutions/tree/master/0867-transpose-matrix) |
 | [0946-validate-stack-sequences](https://github.com/rishita1404/leetcode_solutions/tree/master/0946-validate-stack-sequences) |
