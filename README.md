@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rishita1404/leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1980-find-unique-binary-string](https://github.com/rishita1404/leetcode_solutions/tree/master/1980-find-unique-binary-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rishita1404/leetcode_solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rishita1404/leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/rishita1404/leetcode_solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2390-removing-stars-from-a-string](https://github.com/rishita1404/leetcode_solutions/tree/master/2390-removing-stars-from-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rishita1404/leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rishita1404/leetcode_solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1980-find-unique-binary-string](https://github.com/rishita1404/leetcode_solutions/tree/master/1980-find-unique-binary-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rishita1404/leetcode_solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rishita1404/leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/rishita1404/leetcode_solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/rishita1404/leetcode_solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/rishita1404/leetcode_solutions/tree/master/2256-minimum-average-difference) |
@@ -292,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/rishita1404/leetcode_solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/rishita1404/leetcode_solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1980-find-unique-binary-string](https://github.com/rishita1404/leetcode_solutions/tree/master/1980-find-unique-binary-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rishita1404/leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/rishita1404/leetcode_solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/rishita1404/leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/rishita1404/leetcode_solutions/tree/master/2351-first-letter-to-appear-twice) |
@@ -391,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1221-split-a-string-in-balanced-strings](https://github.com/rishita1404/leetcode_solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1512-number-of-good-pairs](https://github.com/rishita1404/leetcode_solutions/tree/master/1512-number-of-good-pairs) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/rishita1404/leetcode_solutions/tree/master/1704-determine-if-string-halves-are-alike) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rishita1404/leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/rishita1404/leetcode_solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rishita1404/leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
