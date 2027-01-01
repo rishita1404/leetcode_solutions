@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/rishita1404/leetcode_solutions/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0680-valid-palindrome-ii](https://github.com/rishita1404/leetcode_solutions/tree/master/0680-valid-palindrome-ii) |
 | [0771-jewels-and-stones](https://github.com/rishita1404/leetcode_solutions/tree/master/0771-jewels-and-stones) |
+| [0796-rotate-string](https://github.com/rishita1404/leetcode_solutions/tree/master/0796-rotate-string) |
 | [0819-most-common-word](https://github.com/rishita1404/leetcode_solutions/tree/master/0819-most-common-word) |
 | [0844-backspace-string-compare](https://github.com/rishita1404/leetcode_solutions/tree/master/0844-backspace-string-compare) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/rishita1404/leetcode_solutions/tree/master/0884-uncommon-words-from-two-sentences) |
@@ -622,6 +623,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rishita1404/leetcode_solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0796-rotate-string](https://github.com/rishita1404/leetcode_solutions/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
